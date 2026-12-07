@@ -3,7 +3,7 @@ title: "North Pole Dispatch: architecting multi-agent workflows with Microsoft F
 date: 2026-12-07
 publishdate: 2026-12-07
 tags: ["Azure", "AI", "DevOps"]
-draft: true
+draft: false
 ---
 
 **This post is part of [Festive Tech Calendar 2026](https://festivetechcalendar.com/), a month of community-created technical content throughout December.**

@@ -3,7 +3,7 @@ title: "Santa doesn't ship hallucinations: build a five-agent Foundry workshop i
 date: 2026-12-16
 publishdate: 2026-12-16
 tags: ["Azure", "AI", ".NET Development"]
-draft: true
+draft: false
 ---
 
 <blockquote style="border-left: 4px solid #c62828; padding: 1rem 1.5rem;">

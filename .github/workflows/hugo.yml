@@ -81,11 +81,16 @@ jobs:
           fi
 
           if [ -n "$CHANGED_POSTS" ]; then
+            FUTURE_POSTS=$(TZ=Europe/Brussels hugo list future)
             while IFS= read -r POST_FILE; do
               [ -z "$POST_FILE" ] && continue
               [ -f "$POST_FILE" ] || continue
               if grep -qE '^draft:[[:space:]]*true[[:space:]]*$' "$POST_FILE"; then
                 echo "Skipping draft post: $POST_FILE"
+                continue
+              fi
+              if printf '%s\n' "$FUTURE_POSTS" | python3 -c "import csv,sys; path=sys.argv[1]; sys.exit(0 if any(row.get('path')==path for row in csv.DictReader(sys.stdin)) else 1)" "$POST_FILE"; then
+                echo "Skipping future post: $POST_FILE"
                 continue
               fi
               TITLE=$(sed -nE 's/^title:[[:space:]]*"(.*)"[[:space:]]*$/\1/p; t; s/^title:[[:space:]]*(.*)$/\1/p' "$POST_FILE" | head -n 1)
