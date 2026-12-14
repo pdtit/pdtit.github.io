@@ -1,7 +1,7 @@
 ---
 title: "Santa doesn't ship hallucinations: build a five-agent Foundry workshop in C#"
-date: 2026-12-16
-publishdate: 2026-12-16
+date: 2026-12-14
+publishdate: 2026-12-14
 tags: ["Azure", "AI", ".NET Development"]
 draft: false
 ---
