@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Find a commit without remembering its ID</title>
+  <desc id="desc">A magnifying glass and an example search illustrate filtering commit titles and descriptions by project, repository, author, or branch.</desc>
+  <rect width="1200" height="500" rx="28" fill="#faf7ef"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#a17c46">AZURE DEVOPS IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#3d3c3a">Remember the change, not the commit ID?</text>
+  <circle cx="220" cy="259" r="85" fill="#fff" stroke="#86b5b4" stroke-width="15"/><path d="m281 320 65 65" stroke="#86b5b4" stroke-width="20" stroke-linecap="round"/>
+  <path d="M178 244h82M178 270h58" stroke="#c1d9d4" stroke-width="9" stroke-linecap="round"/>
+  <rect x="424" y="172" width="697" height="248" rx="20" fill="#fff" stroke="#eadfc8" stroke-width="2"/>
+  <rect x="458" y="202" width="630" height="55" rx="12" fill="#f5f7f5"/>
+  <text x="482" y="238" font-family="Arial, sans-serif" font-size="22" fill="#53666a">Search commit title or description</text>
+  <text x="460" y="306" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#3d3c3a">Narrow it down</text>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#5e706a" text-anchor="middle">
+    <rect x="460" y="329" width="125" height="45" rx="22" fill="#e4f2eb"/><text x="522" y="358">Project</text>
+    <rect x="599" y="329" width="146" height="45" rx="22" fill="#e4f2eb"/><text x="672" y="358">Repository</text>
+    <rect x="759" y="329" width="125" height="45" rx="22" fill="#e4f2eb"/><text x="821" y="358">Author</text>
+    <rect x="898" y="329" width="125" height="45" rx="22" fill="#e4f2eb"/><text x="960" y="358">Branch</text>
+  </g>
+  <text x="64" y="478" font-family="Arial, sans-serif" font-size="17" fill="#918976">Illustrative search, not an actual Azure DevOps interface</text>
+</svg>

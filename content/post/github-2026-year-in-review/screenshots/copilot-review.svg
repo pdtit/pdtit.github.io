@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Choosing review effort</title>
+  <desc id="desc">A review-effort dial highlights Lite, Balanced, and Max; Adaptive selects an effort up to the configured maximum, while a human reviews findings.</desc>
+  <rect width="1200" height="500" rx="28" fill="#f1f5ff"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#576db0">GITHUB IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1e3059">Review depth is a choice</text>
+  <path d="M150 360a175 175 0 0 1 350 0" fill="none" stroke="#dce4f7" stroke-width="34" stroke-linecap="round"/>
+  <path d="M150 360a175 175 0 0 1 125-168" fill="none" stroke="#75c5aa" stroke-width="34" stroke-linecap="round"/>
+  <path d="M288 188a175 175 0 0 1 122 22" fill="none" stroke="#efc177" stroke-width="34"/>
+  <path d="M420 218a175 175 0 0 1 80 142" fill="none" stroke="#e89483" stroke-width="34" stroke-linecap="round"/>
+  <path d="M325 360l91-105" stroke="#344e86" stroke-width="8" stroke-linecap="round"/><circle cx="325" cy="360" r="16" fill="#344e86"/>
+  <text x="120" y="412" font-family="Arial, sans-serif" font-size="20" fill="#4a617b">Lite</text><text x="284" y="164" font-family="Arial, sans-serif" font-size="20" fill="#4a617b">Balanced</text><text x="477" y="412" font-family="Arial, sans-serif" font-size="20" fill="#4a617b">Max</text>
+  <rect x="630" y="172" width="493" height="242" rx="20" fill="#fff" stroke="#cfdbf3" stroke-width="2"/>
+  <text x="666" y="222" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#1e3059">Adaptive chooses a depth</text>
+  <text x="666" y="263" font-family="Arial, sans-serif" font-size="20" fill="#536583">within your configured maximum.</text>
+  <path d="M666 288h420" stroke="#e4e9f5" stroke-width="2"/>
+  <text x="666" y="329" font-family="Arial, sans-serif" font-size="20" fill="#536583">Deeper reviews can cost more.</text>
+  <text x="666" y="365" font-family="Arial, sans-serif" font-size="20" fill="#536583">People still review the findings.</text>
+  <text x="64" y="478" font-family="Arial, sans-serif" font-size="17" fill="#7182a8">Conceptual illustration, not a product screenshot</text>
+</svg>

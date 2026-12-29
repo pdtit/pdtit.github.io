@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">A place to follow agent work</title>
+  <desc id="desc">Three parallel agent tasks converge on a human review point. The cards are illustrative and do not represent an actual application interface.</desc>
+  <rect width="1200" height="500" rx="28" fill="#edf6f5"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#398179">GITHUB IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1e3d46">More tasks, one place to follow along</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="72" y="170" width="320" height="72" rx="14" fill="#fff" stroke="#b7d9d4" stroke-width="2"/><circle cx="107" cy="206" r="11" fill="#6ec7b4"/><text x="135" y="214" font-size="23" fill="#264950">Explore an issue</text>
+    <rect x="72" y="265" width="320" height="72" rx="14" fill="#fff" stroke="#b7d9d4" stroke-width="2"/><circle cx="107" cy="301" r="11" fill="#e6bf6c"/><text x="135" y="309" font-size="23" fill="#264950">Propose a change</text>
+    <rect x="72" y="360" width="320" height="72" rx="14" fill="#fff" stroke="#b7d9d4" stroke-width="2"/><circle cx="107" cy="396" r="11" fill="#a998e4"/><text x="135" y="404" font-size="23" fill="#264950">Investigate a failure</text>
+    <path d="M403 206h110q40 0 40 95M403 301h150M403 396h110q40 0 40-95M553 301h106" fill="none" stroke="#77aaa3" stroke-width="4" stroke-linecap="round"/>
+    <rect x="660" y="185" width="430" height="230" rx="25" fill="#fff" stroke="#b7d9d4" stroke-width="2"/>
+    <circle cx="875" cy="251" r="38" fill="#d8efea"/><circle cx="875" cy="244" r="12" fill="#328579"/><path d="M851 271q24-25 48 0" fill="#328579"/>
+    <text x="875" y="332" text-anchor="middle" font-size="28" font-weight="bold" fill="#1e3d46">Human review</text>
+    <text x="875" y="370" text-anchor="middle" font-size="20" fill="#526f70">Inspect the work. Decide what ships.</text>
+    <text x="64" y="478" font-size="17" fill="#60837e">Conceptual illustration, not a product screenshot</text>
+  </g>
+</svg>

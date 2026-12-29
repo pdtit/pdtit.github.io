@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">From work item to pull request</title>
+  <desc id="desc">An illustrative work item travels across a three-column board, with a pull request indicator visible during review.</desc>
+  <rect width="1200" height="500" rx="28" fill="#edf7fb"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#3c7f9e">AZURE DEVOPS IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#193d55">A quick signal from the board</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="159" width="1072" height="279" rx="20" fill="#fff" stroke="#c6e1eb" stroke-width="2"/>
+    <text x="108" y="205" font-size="22" font-weight="bold" fill="#55798c">TO DO</text><text x="459" y="205" font-size="22" font-weight="bold" fill="#55798c">IN PROGRESS</text><text x="811" y="205" font-size="22" font-weight="bold" fill="#55798c">IN REVIEW</text>
+    <path d="M413 180v230M765 180v230" stroke="#e1eef2" stroke-width="3"/>
+    <rect x="107" y="235" width="258" height="130" rx="12" fill="#f3f8fa"/><path d="M132 266h175M132 293h136" stroke="#c8dce4" stroke-width="9" stroke-linecap="round"/>
+    <rect x="810" y="235" width="278" height="158" rx="12" fill="#e8f4ff" stroke="#9ccbe7" stroke-width="2"/>
+    <text x="834" y="275" font-size="21" font-weight="bold" fill="#265477">Work item</text><path d="M834 293h185" stroke="#b3d3e6" stroke-width="8" stroke-linecap="round"/>
+    <rect x="834" y="320" width="171" height="43" rx="21" fill="#d2eddf"/><text x="858" y="348" font-size="18" fill="#286a4d">Linked PR</text>
+    <path d="M484 307h206m-19-15 19 15-19 15" fill="none" stroke="#94bdce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="478" font-size="17" fill="#6e91a1">Illustrative board, not an actual Azure DevOps interface</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Understanding Copilot usage</title>
+  <desc id="desc">Illustration showing tokens contributing to AI Credits, with private repository code review also using Actions minutes. Actual costs and plan terms vary.</desc>
+  <rect width="1200" height="500" rx="28" fill="#f8f6ee"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#a66736">GITHUB IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#293249">A new way to think about usage</text>
+  <rect x="64" y="165" width="318" height="226" rx="20" fill="#fff" stroke="#eadbc8" stroke-width="2"/>
+  <text x="96" y="212" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#293249">Token usage</text>
+  <rect x="96" y="243" width="162" height="24" rx="12" fill="#edb86a"/><text x="274" y="262" font-family="Arial, sans-serif" font-size="18" fill="#514a43">input</text>
+  <rect x="96" y="288" width="115" height="24" rx="12" fill="#da8e70"/><text x="227" y="307" font-family="Arial, sans-serif" font-size="18" fill="#514a43">output</text>
+  <rect x="96" y="333" width="78" height="24" rx="12" fill="#a1bba8"/><text x="190" y="352" font-family="Arial, sans-serif" font-size="18" fill="#514a43">cached</text>
+  <path d="M405 278h54m-15-12 15 12-15 12" fill="none" stroke="#b69d82" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="589" cy="276" r="105" fill="#eadbf9"/><circle cx="589" cy="276" r="77" fill="#fff"/>
+  <text x="589" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#543f80">AI</text>
+  <text x="589" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#543f80">Credits</text>
+  <path d="M719 278h54m-15-12 15 12-15 12" fill="none" stroke="#b69d82" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="794" y="165" width="342" height="226" rx="20" fill="#fff" stroke="#eadbc8" stroke-width="2"/>
+  <text x="826" y="212" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#293249">Keep an eye on</text>
+  <text x="826" y="258" font-family="Arial, sans-serif" font-size="20" fill="#514a43">Model rates and budgets</text>
+  <text x="826" y="305" font-family="Arial, sans-serif" font-size="20" fill="#514a43">Plan transition details</text>
+  <text x="826" y="352" font-family="Arial, sans-serif" font-size="20" fill="#514a43">Review: Actions minutes too*</text>
+  <text x="64" y="462" font-family="Arial, sans-serif" font-size="18" fill="#766a5e">* Private repositories. Usage and pricing depend on plan, model, and configuration.</text>
+</svg>

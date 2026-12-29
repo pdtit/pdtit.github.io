@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Azure DevOps Remote MCP Server</title>
+  <desc id="desc">A compatible assistant connects through the Microsoft-hosted Remote MCP Server to authorized work items, repositories, and pipelines using Microsoft Entra authentication.</desc>
+  <rect width="1200" height="500" rx="28" fill="#f2f7ff"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#5277ae">AZURE DEVOPS IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#20375d">Connect an assistant to project context</text>
+  <rect x="74" y="190" width="240" height="196" rx="24" fill="#fff" stroke="#c6d9ee" stroke-width="2"/>
+  <circle cx="194" cy="248" r="36" fill="#dbeafc"/><circle cx="182" cy="244" r="5" fill="#507caf"/><circle cx="206" cy="244" r="5" fill="#507caf"/><path d="M179 261q15 12 30 0" fill="none" stroke="#507caf" stroke-width="4" stroke-linecap="round"/>
+  <text x="194" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#20375d">AI assistant</text>
+  <rect x="440" y="190" width="295" height="196" rx="24" fill="#dcecff" stroke="#b8d2ef" stroke-width="2"/>
+  <path d="M530 244h115M548 229h79M548 259h79" stroke="#6b97c5" stroke-width="7" stroke-linecap="round"/>
+  <text x="588" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#20375d">Remote MCP</text>
+  <text x="588" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#506c8f">Microsoft-hosted</text>
+  <path d="M325 286h100m-17-13 17 13-17 13M746 286h100m-17-13 17 13-17 13" fill="none" stroke="#7ea7d0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="863" y="176" width="260" height="225" rx="24" fill="#fff" stroke="#c6d9ee" stroke-width="2"/>
+  <text x="895" y="224" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#20375d">Azure DevOps</text>
+  <text x="895" y="267" font-family="Arial, sans-serif" font-size="20" fill="#506c8f">Work items</text><text x="895" y="309" font-family="Arial, sans-serif" font-size="20" fill="#506c8f">Repositories</text><text x="895" y="351" font-family="Arial, sans-serif" font-size="20" fill="#506c8f">Pipelines</text>
+  <text x="600" y="451" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#536f93">Microsoft Entra authentication + existing permissions</text>
+</svg>

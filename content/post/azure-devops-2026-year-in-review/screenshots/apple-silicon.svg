@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Apple Silicon agents in Azure Pipelines</title>
+  <desc id="desc">An illustrated ARM64 chip connects to a pipeline, with callouts for the GitHub-hosted Agents pool and per-minute billing.</desc>
+  <rect width="1200" height="500" rx="28" fill="#ecf7f3"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#438574">AZURE DEVOPS IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#21463f">Native Apple Silicon builds</text>
+  <rect x="132" y="196" width="230" height="190" rx="20" fill="#fff" stroke="#93c9b8" stroke-width="4"/>
+  <rect x="166" y="230" width="162" height="122" rx="12" fill="#d9f0e8"/>
+  <text x="247" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#397562">ARM64</text>
+  <path d="M162 181v15m42-15v15m42-15v15m42-15v15m42-15v15M162 386v15m42-15v15m42-15v15m42-15v15m42-15v15M117 225h15m-15 42h15m-15 42h15m-15 42h15M362 225h15m-15 42h15m-15 42h15m-15 42h15" stroke="#93c9b8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M397 291h112m-19-14 19 14-19 14" fill="none" stroke="#80b5a4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="535" y="167" width="581" height="260" rx="22" fill="#fff" stroke="#cce9df" stroke-width="2"/>
+  <text x="573" y="220" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#21463f">Azure Pipelines</text>
+  <text x="573" y="266" font-family="Arial, sans-serif" font-size="21" fill="#50786d">GitHub-hosted Agents pool</text>
+  <text x="573" y="306" font-family="Arial, sans-serif" font-size="21" fill="#50786d">macOS / Xcode image options</text>
+  <text x="573" y="346" font-family="Arial, sans-serif" font-size="21" fill="#50786d">Pay-as-you-go: charged per minute</text>
+  <text x="573" y="391" font-family="Arial, sans-serif" font-size="19" fill="#748f85">Check current availability and pricing.</text>
+  <text x="64" y="478" font-family="Arial, sans-serif" font-size="17" fill="#76988d">Conceptual illustration, not a product screenshot</text>
+</svg>

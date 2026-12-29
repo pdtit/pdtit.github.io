@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Copilot review and the team's decision</title>
+  <desc id="desc">Copilot can comment on an Azure Repos pull request; people inspect the suggestions and remain responsible for approval.</desc>
+  <rect width="1200" height="500" rx="28" fill="#f4f2ff"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#7162ad">AZURE DEVOPS IN 2026</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#343154">Copilot can comment. The team decides.</text>
+  <rect x="70" y="166" width="570" height="259" rx="20" fill="#fff" stroke="#d7d0eb" stroke-width="2"/>
+  <text x="105" y="216" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#343154">Pull request</text>
+  <path d="M110 252h180M110 284h228M110 316h156" stroke="#d1d7e8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="315" y="260" width="280" height="109" rx="16" fill="#ede9fc"/><path d="M315 338l-18 17 27-4" fill="#ede9fc"/>
+  <text x="341" y="299" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#5b4b96">Copilot suggestion</text>
+  <text x="341" y="332" font-family="Arial, sans-serif" font-size="18" fill="#706887">Inspect and test</text>
+  <path d="M665 292h83m-16-13 16 13-16 13" fill="none" stroke="#a196c7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="907" cy="236" r="51" fill="#dcecf2"/><circle cx="907" cy="225" r="15" fill="#5a92a4"/><path d="M876 262q31-30 62 0" fill="#5a92a4"/>
+  <text x="907" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#343154">Team review</text>
+  <text x="907" y="371" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#706887">Approval stays with people</text>
+  <text x="64" y="478" font-family="Arial, sans-serif" font-size="17" fill="#87809b">Conceptual illustration, not a product screenshot</text>
+</svg>
